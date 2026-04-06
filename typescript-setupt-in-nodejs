@@ -22,4 +22,9 @@
     "include": ["src"],
     "exclude": ["node_modules"]
 }
-12. npm i nodemon
+12. npm i nodemon 
+    or,
+    npm install -D tsx
+
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts"
